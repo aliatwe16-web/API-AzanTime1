@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Prayer Times</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🕌 Daily Prayer Times</h1>
+
+        <!-- Input Section -->
+        <div class="search-box">
+            <input type="text" id="countryInput" placeholder="Enter country name (example: Lebanon)">
+            <button id="getTimesBtn">Get Prayer Times</button>
+        </div>
+
+        <!-- Location + Date -->
+        <div id="info"></div>
+
+        <!-- Error Message -->
+        <p id="error"></p>
+
+        <!-- Prayer Times Table -->
+        <table id="prayerTable">
+            <tr>
+                <th>Prayer</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Fajr (Al Soboh)</td>
+                <td id="fajr">--</td>
+            </tr>
+            <tr>
+                <td>Sunrise</td>
+                <td id="sunrise">--</td>
+            </tr>
+            <tr>
+                <td>Dhuhr (Al Dohr)</td>
+                <td id="dhuhr">--</td>
+            </tr>
+            <tr>
+                <td>Asr (Al Aaser)</td>
+                <td id="asr">--</td>
+            </tr>
+            <tr>
+                <td>Maghrib</td>
+                <td id="maghrib">--</td>
+            </tr>
+            <tr>
+                <td>Isha (Al 3esha)</td>
+                <td id="isha">--</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
